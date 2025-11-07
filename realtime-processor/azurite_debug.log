@@ -1,0 +1,250 @@
+2025-11-07T09:06:32.913Z 	 info: Azurite Blob service is starting on 127.0.0.1:10000
+2025-11-07T09:06:32.916Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:06:32.916Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:06:32.932Z 	 info: BlobGCManager:start() Starting BlobGCManager. Set status to Initializing.
+2025-11-07T09:06:32.933Z 	 info: BlobGCManager:start() Trigger mark and sweep loop. Set status to Running.
+2025-11-07T09:06:32.933Z 	 info: BlobGCManager:markSweepLoop() Start next mark and sweep.
+2025-11-07T09:06:32.933Z 	 info: BlobGCManager:markSweep() Get all extents.
+2025-11-07T09:06:32.935Z 	 info: BlobGCManager:start() BlobGCManager successfully started.
+2025-11-07T09:06:32.943Z 	 info: BlobGCManager:markSweep() Got 0 extents.
+2025-11-07T09:06:32.943Z 	 info: BlobGCManager:markSweep() Get referred extents.
+2025-11-07T09:06:32.944Z 	 info: BlobGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:06:32.944Z 	 info: BlobGCManager:markSweepLoop() Mark and sweep finished, taken 11ms.
+2025-11-07T09:06:32.944Z 	 info: BlobGCManager:markSweepLoop() Sleep for 600000ms.
+2025-11-07T09:06:32.952Z 	 info: Azurite Blob service successfully listens on http://127.0.0.1:10000
+2025-11-07T09:06:32.952Z 	 info: Azurite Queue service is starting on 127.0.0.1:10001
+2025-11-07T09:06:32.953Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:06:32.953Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:06:32.981Z 	 info: QueueGCManager:start() Starting QueueGCManager, set status to Initializing
+2025-11-07T09:06:32.981Z 	 info: QueueGCManager:start() Trigger mark and sweep loop, set status to Running.
+2025-11-07T09:06:32.981Z 	 info: QueueGCManager:markSweepLoop() Start new mark and sweep.
+2025-11-07T09:06:32.981Z 	 info: QueueGCManger:markSweep() Get all extents.
+2025-11-07T09:06:32.982Z 	 info: QueueGCManager:start() QueueGCManager successfully started.
+2025-11-07T09:06:32.982Z 	 info: QueueGCManager:marksweep() Get 0 extents.
+2025-11-07T09:06:32.982Z 	 info: QueueGCManager:markSweep() Get referred extents, then remove from allExtents.
+2025-11-07T09:06:32.983Z 	 info: QueueGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:06:32.983Z 	 info: QueueGCManager:markSweepLoop() Mark and sweep finished, take 2ms.
+2025-11-07T09:06:32.983Z 	 info: QueueGCManager:markSweepLoop() Sleep for 60000
+2025-11-07T09:06:32.986Z 	 info: Azurite Queue service successfully listens on http://127.0.0.1:10001
+2025-11-07T09:06:32.987Z 	 info: Azurite Table service is starting on 127.0.0.1:10002
+2025-11-07T09:06:32.987Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:06:32.987Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:06:33.010Z 	 info: Azurite Table service successfully listens on http://127.0.0.1:10002
+2025-11-07T09:06:33.013Z 	 info: InstaceID be4a4b37-7324-40cb-97d1-c7ee5b2e2467, SessionID 166786c2-6c33-480e-b534-aff5e1a43f3f.
+2025-11-07T09:06:33.084Z 	 info: Telemetry initialize successfully.
+2025-11-07T09:06:33.091Z 	 verbose: Send start telemetry
+2025-11-07T09:07:32.920Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:07:32.920Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:07:32.966Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:07:32.967Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:07:32.998Z 	 info: QueueGCManager:markSweepLoop() Start new mark and sweep.
+2025-11-07T09:07:32.998Z 	 info: QueueGCManger:markSweep() Get all extents.
+2025-11-07T09:07:32.998Z 	 info: QueueGCManager:marksweep() Get 0 extents.
+2025-11-07T09:07:32.998Z 	 info: QueueGCManager:markSweep() Get referred extents, then remove from allExtents.
+2025-11-07T09:07:32.998Z 	 info: QueueGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:07:32.998Z 	 info: QueueGCManager:markSweepLoop() Mark and sweep finished, take 0ms.
+2025-11-07T09:07:32.998Z 	 info: QueueGCManager:markSweepLoop() Sleep for 60000
+2025-11-07T09:07:32.998Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:07:32.998Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:08:32.931Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:08:32.932Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:08:32.978Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:08:32.978Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:08:33.008Z 	 info: QueueGCManager:markSweepLoop() Start new mark and sweep.
+2025-11-07T09:08:33.008Z 	 info: QueueGCManger:markSweep() Get all extents.
+2025-11-07T09:08:33.008Z 	 info: QueueGCManager:marksweep() Get 0 extents.
+2025-11-07T09:08:33.008Z 	 info: QueueGCManager:markSweep() Get referred extents, then remove from allExtents.
+2025-11-07T09:08:33.008Z 	 info: QueueGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:08:33.008Z 	 info: QueueGCManager:markSweepLoop() Mark and sweep finished, take 0ms.
+2025-11-07T09:08:33.008Z 	 info: QueueGCManager:markSweepLoop() Sleep for 60000
+2025-11-07T09:08:33.009Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:08:33.009Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:09:32.934Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:09:32.935Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:09:32.981Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:09:32.981Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:09:33.013Z 	 info: QueueGCManager:markSweepLoop() Start new mark and sweep.
+2025-11-07T09:09:33.013Z 	 info: QueueGCManger:markSweep() Get all extents.
+2025-11-07T09:09:33.013Z 	 info: QueueGCManager:marksweep() Get 0 extents.
+2025-11-07T09:09:33.013Z 	 info: QueueGCManager:markSweep() Get referred extents, then remove from allExtents.
+2025-11-07T09:09:33.013Z 	 info: QueueGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:09:33.013Z 	 info: QueueGCManager:markSweepLoop() Mark and sweep finished, take 0ms.
+2025-11-07T09:09:33.013Z 	 info: QueueGCManager:markSweepLoop() Sleep for 60000
+2025-11-07T09:09:33.014Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:09:33.014Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:10:32.945Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:10:32.946Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:10:32.992Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:10:32.992Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:10:33.023Z 	 info: QueueGCManager:markSweepLoop() Start new mark and sweep.
+2025-11-07T09:10:33.023Z 	 info: QueueGCManger:markSweep() Get all extents.
+2025-11-07T09:10:33.024Z 	 info: QueueGCManager:marksweep() Get 0 extents.
+2025-11-07T09:10:33.024Z 	 info: QueueGCManager:markSweep() Get referred extents, then remove from allExtents.
+2025-11-07T09:10:33.024Z 	 info: QueueGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:10:33.024Z 	 info: QueueGCManager:markSweepLoop() Mark and sweep finished, take 1ms.
+2025-11-07T09:10:33.024Z 	 info: QueueGCManager:markSweepLoop() Sleep for 60000
+2025-11-07T09:10:33.024Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:10:33.024Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:11:32.961Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:11:32.962Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:11:33.007Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:11:33.007Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:11:33.038Z 	 info: QueueGCManager:markSweepLoop() Start new mark and sweep.
+2025-11-07T09:11:33.038Z 	 info: QueueGCManger:markSweep() Get all extents.
+2025-11-07T09:11:33.038Z 	 info: QueueGCManager:marksweep() Get 0 extents.
+2025-11-07T09:11:33.038Z 	 info: QueueGCManager:markSweep() Get referred extents, then remove from allExtents.
+2025-11-07T09:11:33.038Z 	 info: QueueGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:11:33.038Z 	 info: QueueGCManager:markSweepLoop() Mark and sweep finished, take 0ms.
+2025-11-07T09:11:33.038Z 	 info: QueueGCManager:markSweepLoop() Sleep for 60000
+2025-11-07T09:11:33.039Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:11:33.039Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:12:32.972Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:12:32.973Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:12:33.019Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:12:33.019Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:12:33.051Z 	 info: QueueGCManager:markSweepLoop() Start new mark and sweep.
+2025-11-07T09:12:33.051Z 	 info: QueueGCManger:markSweep() Get all extents.
+2025-11-07T09:12:33.051Z 	 info: QueueGCManager:marksweep() Get 0 extents.
+2025-11-07T09:12:33.051Z 	 info: QueueGCManager:markSweep() Get referred extents, then remove from allExtents.
+2025-11-07T09:12:33.051Z 	 info: QueueGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:12:33.051Z 	 info: QueueGCManager:markSweepLoop() Mark and sweep finished, take 0ms.
+2025-11-07T09:12:33.051Z 	 info: QueueGCManager:markSweepLoop() Sleep for 60000
+2025-11-07T09:12:33.052Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:12:33.052Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:13:32.987Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:13:32.987Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:13:33.033Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:13:33.033Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:13:33.064Z 	 info: QueueGCManager:markSweepLoop() Start new mark and sweep.
+2025-11-07T09:13:33.064Z 	 info: QueueGCManger:markSweep() Get all extents.
+2025-11-07T09:13:33.065Z 	 info: QueueGCManager:marksweep() Get 0 extents.
+2025-11-07T09:13:33.065Z 	 info: QueueGCManager:markSweep() Get referred extents, then remove from allExtents.
+2025-11-07T09:13:33.065Z 	 info: QueueGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:13:33.065Z 	 info: QueueGCManager:markSweepLoop() Mark and sweep finished, take 1ms.
+2025-11-07T09:13:33.065Z 	 info: QueueGCManager:markSweepLoop() Sleep for 60000
+2025-11-07T09:13:33.065Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:13:33.065Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:14:32.993Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:14:32.993Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:14:33.040Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:14:33.040Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:14:33.071Z 	 info: QueueGCManager:markSweepLoop() Start new mark and sweep.
+2025-11-07T09:14:33.071Z 	 info: QueueGCManger:markSweep() Get all extents.
+2025-11-07T09:14:33.071Z 	 info: QueueGCManager:marksweep() Get 0 extents.
+2025-11-07T09:14:33.071Z 	 info: QueueGCManager:markSweep() Get referred extents, then remove from allExtents.
+2025-11-07T09:14:33.071Z 	 info: QueueGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:14:33.071Z 	 info: QueueGCManager:markSweepLoop() Mark and sweep finished, take 0ms.
+2025-11-07T09:14:33.071Z 	 info: QueueGCManager:markSweepLoop() Sleep for 60000
+2025-11-07T09:14:33.071Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:14:33.071Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:15:33.008Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:15:33.009Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:15:33.054Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:15:33.054Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:15:33.086Z 	 info: QueueGCManager:markSweepLoop() Start new mark and sweep.
+2025-11-07T09:15:33.086Z 	 info: QueueGCManger:markSweep() Get all extents.
+2025-11-07T09:15:33.086Z 	 info: QueueGCManager:marksweep() Get 0 extents.
+2025-11-07T09:15:33.086Z 	 info: QueueGCManager:markSweep() Get referred extents, then remove from allExtents.
+2025-11-07T09:15:33.087Z 	 info: QueueGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:15:33.087Z 	 info: QueueGCManager:markSweepLoop() Mark and sweep finished, take 1ms.
+2025-11-07T09:15:33.087Z 	 info: QueueGCManager:markSweepLoop() Sleep for 60000
+2025-11-07T09:15:33.087Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:15:33.087Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:16:32.965Z 	 info: BlobGCManager:markSweepLoop() Start next mark and sweep.
+2025-11-07T09:16:32.965Z 	 info: BlobGCManager:markSweep() Get all extents.
+2025-11-07T09:16:32.966Z 	 info: BlobGCManager:markSweep() Got 0 extents.
+2025-11-07T09:16:32.966Z 	 info: BlobGCManager:markSweep() Get referred extents.
+2025-11-07T09:16:32.966Z 	 info: BlobGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:16:32.966Z 	 info: BlobGCManager:markSweepLoop() Mark and sweep finished, taken 1ms.
+2025-11-07T09:16:32.966Z 	 info: BlobGCManager:markSweepLoop() Sleep for 600000ms.
+2025-11-07T09:16:33.013Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:16:33.013Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:16:33.060Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:16:33.060Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:16:33.091Z 	 info: QueueGCManager:markSweepLoop() Start new mark and sweep.
+2025-11-07T09:16:33.091Z 	 info: QueueGCManger:markSweep() Get all extents.
+2025-11-07T09:16:33.091Z 	 info: QueueGCManager:marksweep() Get 0 extents.
+2025-11-07T09:16:33.091Z 	 info: QueueGCManager:markSweep() Get referred extents, then remove from allExtents.
+2025-11-07T09:16:33.091Z 	 info: QueueGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:16:33.091Z 	 info: QueueGCManager:markSweepLoop() Mark and sweep finished, take 0ms.
+2025-11-07T09:16:33.091Z 	 info: QueueGCManager:markSweepLoop() Sleep for 60000
+2025-11-07T09:16:33.092Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:16:33.092Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:17:33.016Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:17:33.016Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:17:33.063Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:17:33.063Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:17:33.094Z 	 info: QueueGCManager:markSweepLoop() Start new mark and sweep.
+2025-11-07T09:17:33.095Z 	 info: QueueGCManger:markSweep() Get all extents.
+2025-11-07T09:17:33.095Z 	 info: QueueGCManager:marksweep() Get 0 extents.
+2025-11-07T09:17:33.095Z 	 info: QueueGCManager:markSweep() Get referred extents, then remove from allExtents.
+2025-11-07T09:17:33.095Z 	 info: QueueGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:17:33.095Z 	 info: QueueGCManager:markSweepLoop() Mark and sweep finished, take 1ms.
+2025-11-07T09:17:33.095Z 	 info: QueueGCManager:markSweepLoop() Sleep for 60000
+2025-11-07T09:17:33.095Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:17:33.095Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:18:33.028Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:18:33.028Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:18:33.074Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:18:33.074Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:18:33.105Z 	 info: QueueGCManager:markSweepLoop() Start new mark and sweep.
+2025-11-07T09:18:33.105Z 	 info: QueueGCManger:markSweep() Get all extents.
+2025-11-07T09:18:33.105Z 	 info: QueueGCManager:marksweep() Get 0 extents.
+2025-11-07T09:18:33.106Z 	 info: QueueGCManager:markSweep() Get referred extents, then remove from allExtents.
+2025-11-07T09:18:33.106Z 	 info: QueueGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:18:33.106Z 	 info: QueueGCManager:markSweepLoop() Mark and sweep finished, take 1ms.
+2025-11-07T09:18:33.106Z 	 info: QueueGCManager:markSweepLoop() Sleep for 60000
+2025-11-07T09:18:33.106Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:18:33.106Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:19:33.038Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:19:33.038Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:19:33.085Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:19:33.085Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:19:33.116Z 	 info: QueueGCManager:markSweepLoop() Start new mark and sweep.
+2025-11-07T09:19:33.116Z 	 info: QueueGCManger:markSweep() Get all extents.
+2025-11-07T09:19:33.117Z 	 info: QueueGCManager:marksweep() Get 0 extents.
+2025-11-07T09:19:33.117Z 	 info: QueueGCManager:markSweep() Get referred extents, then remove from allExtents.
+2025-11-07T09:19:33.117Z 	 info: QueueGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:19:33.117Z 	 info: QueueGCManager:markSweepLoop() Mark and sweep finished, take 1ms.
+2025-11-07T09:19:33.117Z 	 info: QueueGCManager:markSweepLoop() Sleep for 60000
+2025-11-07T09:19:33.117Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:19:33.117Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:20:33.044Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:20:33.045Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:20:33.092Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:20:33.092Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:20:33.122Z 	 info: QueueGCManager:markSweepLoop() Start new mark and sweep.
+2025-11-07T09:20:33.122Z 	 info: QueueGCManger:markSweep() Get all extents.
+2025-11-07T09:20:33.122Z 	 info: QueueGCManager:marksweep() Get 0 extents.
+2025-11-07T09:20:33.122Z 	 info: QueueGCManager:markSweep() Get referred extents, then remove from allExtents.
+2025-11-07T09:20:33.122Z 	 info: QueueGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:20:33.122Z 	 info: QueueGCManager:markSweepLoop() Mark and sweep finished, take 0ms.
+2025-11-07T09:20:33.122Z 	 info: QueueGCManager:markSweepLoop() Sleep for 60000
+2025-11-07T09:20:33.122Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:20:33.122Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:21:33.046Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:21:33.047Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:21:33.092Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:21:33.092Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:21:33.123Z 	 info: QueueGCManager:markSweepLoop() Start new mark and sweep.
+2025-11-07T09:21:33.124Z 	 info: QueueGCManger:markSweep() Get all extents.
+2025-11-07T09:21:33.124Z 	 info: QueueGCManager:marksweep() Get 0 extents.
+2025-11-07T09:21:33.124Z 	 info: QueueGCManager:markSweep() Get referred extents, then remove from allExtents.
+2025-11-07T09:21:33.124Z 	 info: QueueGCManager:markSweep() Got referred extents, unreferenced extents count is 0.
+2025-11-07T09:21:33.124Z 	 info: QueueGCManager:markSweepLoop() Mark and sweep finished, take 0ms.
+2025-11-07T09:21:33.124Z 	 info: QueueGCManager:markSweepLoop() Sleep for 60000
+2025-11-07T09:21:33.124Z 	 info: AccountDataStore:init() Refresh accounts from environment variable AZURITE_ACCOUNTS with value undefined
+2025-11-07T09:21:33.124Z 	 info: AccountDataStore:init() Fallback to default emulator account devstoreaccount1.
+2025-11-07T09:22:31.325Z 	 verbose: Send stop telemetry
+2025-11-07T09:22:31.326Z 	 info: Azurite Blob service is closing...
+2025-11-07T09:22:31.326Z 	 info: Azurite Queue service is closing...
+2025-11-07T09:22:31.326Z 	 info: Azurite Table service is closing...
+2025-11-07T09:22:31.327Z 	 info: BlobGCManager:close() Start closing BlobGCManager. Set status to Closing.
+2025-11-07T09:22:31.327Z 	 info: QueueGCManager:close() Start closing QueueGCManager, set status to Closing.
+2025-11-07T09:22:31.328Z 	 info: BlobGCManager:start() Mark and sweep loop is closed.
+2025-11-07T09:22:31.328Z 	 info: BlobGCManager:close() BlobGCManager successfully closed. Set status to Closed.
+2025-11-07T09:22:31.328Z 	 info: QueueGCManager:start() Mark and sweep loop is closed.
+2025-11-07T09:22:31.328Z 	 info: QueueGCManager:close() QueueGCManager successfully closed, set status to Closed.
+2025-11-07T09:22:31.328Z 	 info: Azurite Table service successfully closed
+2025-11-07T09:22:31.329Z 	 info: Azurite Blob service successfully closed
+2025-11-07T09:22:31.329Z 	 info: Azurite Queue service successfully closed

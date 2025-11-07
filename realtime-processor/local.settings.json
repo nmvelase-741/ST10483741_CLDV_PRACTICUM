@@ -1,0 +1,9 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "EventHubConnectionAppSetting": "Endpoint=sb://ehns-rtp-st10483741.servicebus.windows.net/;SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=GuIon2NmDuz1mu04tqELrJ1z5WYtaCj5J+AEhMGXReg=",
+    "SqlConnectionString": "Server=tcp:<your-server>.database.windows.net,1433;Initial Catalog=<your-db>;Persist Security Info=False;User ID=<sqladminuser>;Password=<YourPassword>;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+  }
+}

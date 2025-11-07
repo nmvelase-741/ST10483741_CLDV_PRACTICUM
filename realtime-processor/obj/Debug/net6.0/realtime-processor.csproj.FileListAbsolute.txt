@@ -1,0 +1,3 @@
+C:\Users\RC_Student_Lab\realtime-processor\obj\Debug\net6.0\realtime-processor.csproj.AssemblyReference.cache
+C:\Users\RC_Student_Lab\realtime-processor\obj\Debug\net6.0\realtime-processor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RC_Student_Lab\realtime-processor\obj\Debug\net6.0\realtime-processor.csproj.CoreCompileInputs.cache
